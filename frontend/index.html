@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adopción de Mascotas</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🐾 Adopta una Mascota</h1>
+    <p>Cambia una vida, adopta hoy</p>
+  </header>
+
+  <main>
+    <form id="formMascota" enctype="multipart/form-data">
+      <div class="row">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="number" name="edad" placeholder="Edad" required>
+      </div>
+      <div class="row">
+        <select name="vacunas">
+          <option value="Sí">Vacunado</option>
+          <option value="No">No vacunado</option>
+        </select>
+        <input type="number" name="cantidad_vacunas" placeholder="Cantidad de vacunas">
+      </div>
+      <div class="row">
+        <input type="text" name="raza" placeholder="Raza">
+        <input type="text" name="tamano" placeholder="Tamaño (pequeño, mediano, grande)">
+      </div>
+      <label for="imagen">Cargar imagen:</label>
+      <input type="file" id="imagen" name="imagen" accept="image/*" />
+      <img id="previewImagen" style="max-width: 120px; margin-top: 1rem;" />
+      <button type="submit">Guardar mascota</button>
+    </form>
+
+    <section id="contenedorMascotas"></section>
+  </main>
+
+  <footer>
+    <p>© 2025 Proyecto Adopción | Desarrollado con ❤️</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
